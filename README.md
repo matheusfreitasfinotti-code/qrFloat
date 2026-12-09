@@ -15,13 +15,13 @@
 
 ---
 
-## 🎯 Proposta do projeto
+## Proposta do projeto
 
 O projeto foi criado para modernizar o atendimento presencial do **Float Pub**, conectando clientes, garçons, cozinha e administração em uma única experiência.
 
 Ao escanear o QR Code da mesa, o cliente acessa um cardápio organizado por categorias, pesquisa produtos, monta seu carrinho e envia o pedido. Em seguida, o pedido aparece no painel da cozinha, atravessa um fluxo de preparação em tempo real e pode ser acompanhado pela equipe.
 
-## ✨ Como funciona
+## Como funciona
 
 ```mermaid
 flowchart LR
@@ -36,7 +36,7 @@ flowchart LR
     I --> J[Pagamento e fechamento]
 ```
 
-## 🍽️ Principais recursos
+## Principais recursos
 
 ### Cardápio para o cliente
 - QR exclusivo associado a cada mesa.
@@ -83,7 +83,7 @@ flowchart LR
 - Configuração do estabelecimento.
 - Relatórios de vendas e movimentações.
 
-## 🧑‍💻 Perfis de acesso
+## Perfis de acesso
 
 | Perfil | Responsabilidades |
 |---|---|
@@ -92,7 +92,7 @@ flowchart LR
 | **Cozinha** | Receber pedidos e atualizar o fluxo de preparo |
 | **Administrador** | Gerenciar todo o sistema, produtos, usuários e relatórios |
 
-## 🗂️ Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 qrFloat/
@@ -110,7 +110,7 @@ qrFloat/
 └── estilo.css       # Interface responsiva
 ```
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - **PHP** para backend e regras de negócio.
 - **MySQL / MariaDB** para persistência de dados.
@@ -120,7 +120,7 @@ qrFloat/
 - **Sessões e tokens CSRF** para proteção das operações sensíveis.
 - **API externa qrserver** para geração visual dos QR Codes.
 
-## ⚙️ Requisitos
+## Requisitos
 
 - PHP 7.4 ou superior.
 - Extensão PHP `mysqli` habilitada.
@@ -128,7 +128,7 @@ qrFloat/
 - Apache/Nginx ou servidor PHP local.
 - Conexão com internet para mostrar QR Codes gerados pela API externa.
 
-## 🚀 Executando o projeto
+## Executando o projeto
 
 1. Clone o repositório:
 
@@ -172,7 +172,7 @@ Para usar pelo celular na mesma rede, substitua `SEU-IP-ou-HOST` pelo endereço 
 http://localhost:8080/qr_float
 ```
 
-## 🔐 Segurança antes de publicar
+## Segurança antes de publicar
 
 Antes de disponibilizar o sistema na internet:
 
@@ -183,7 +183,7 @@ Antes de disponibilizar o sistema na internet:
 - Restrinja permissões das pastas de upload e configuração.
 - Use um QR gerado localmente ou autorize uma API própria, caso o funcionamento dependa de internet.
 
-## 📱 Fluxo do QR Code
+## Fluxo do QR Code
 
 Cada mesa recebe um link no seguinte formato:
 
@@ -193,7 +193,7 @@ http://SEU-SERVIDOR/qr_float/cliente/cardapio.php?token=TOKEN_DA_MESA
 
 O token permite validar a mesa antes de liberar o cardápio. Assim, um QR inválido ou uma mesa desativada não pode iniciar pedidos.
 
-## 🧪 Funcionalidades futuras
+## Funcionalidades futuras
 
 - Exportação de pedidos em impressora térmica.
 - Geração local dos QR Codes.
@@ -203,7 +203,7 @@ O token permite validar a mesa antes de liberar o cardápio. Assim, um QR invál
 - Dashboard avançado de vendas e ocupação.
 - Histórico completo de logs e ações administrativas.
 
-## 📄 Licença
+## Licença
 
 Projeto acadêmico/desenvolvido para demonstração e uso em ambiente local. Defina uma licença antes de abrir a utilização comercial ou a contribuição pública.
 
