@@ -1,0 +1,19 @@
+# Ambientes PHP
+.env
+.env.*
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+
+# Dependências e caches locais
+/vendor/
+/node_modules/
+/.cache/
+
+# Arquivos gerados pelo sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos compactados gerados localmente
+*.zip
